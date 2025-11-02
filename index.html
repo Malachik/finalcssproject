@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="description" content="Learning css" />
+    <meta name="Author " content="patrick Gayle" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.lineicons.com/5.0/lineicons.css" />
+    <title>Learning CSS</title>
+    <script src="source/main.js" type="module"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/modern-normalize.css" />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/utils.css" />
+    <link rel="stylesheet" href="styles/mobile-nav.css" />
+    <link rel="stylesheet" href="styles/hero.css" />
+    <link rel="stylesheet" href="styles/pricing.css" />
+    <link rel="stylesheet" href="styles/about.css">
+
+    <link rel="stylesheet" href="styles/testimonials.css">
+    <link rel="stylesheet" href="styles/features.css">
+  </head>
+  <link rel="stylesheet" href="styles/faq.css">
+  <link rel="stylesheet" href="styles/cta.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <body>
+    <!-- HEADER SECTION -->
+    <header class="header container">
+      <!-- HEADER LOGO -->
+      <div class="header__title-container">
+        <img
+          class="header__logo"
+          src="public/logo.png"
+          alt="Girl holding a cup of coffee"
+          loading="lazy"
+          width="720"
+          height="972"
+        />
+        <span class="header__title">Slaying the dragon</span>
+      </div>
+      <!-- HEADER BARS BTN -->
+      <button class="header__bars-btn" aria-label="menu button" id="bars-btn">
+        <svg
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+          />
+        </svg>
+      </button>
+      <!-- HEADER SOCIALS AREA--------------- -->
+      <nav class="header__menu">
+        <div class="header__social-wrapper">
+          <a
+            rel="noreferrer noopener"
+            aria-label="Github"
+            class="header__social"
+            href="http://github.com"
+            target="_blank"
+            ><i class="lni lni-github" aria-hidden="true" title="Github"></i
+          ></a>
+          <a
+            rel="noreferrer noopener"
+            aria-label="youtube"
+            class="header__social"
+            href="http://youtube.com"
+            target="_blank"
+            ><i class="lni lni-youtube" aria-hidden="true" title="youtube"></i
+          ></a>
+          <a
+            rel="noreferrer noopener"
+            aria-label="discord link"
+            class="header__social"
+            href="http://discord.com"
+            target="_blank"
+            ><i class="lni lni-discord" aria-hidden="true" title="discord"></i
+          ></a>
+        </div>
+        <!-- SEPARATOR -->
+        <div class="header__separator"></div>
+        <!-- SIGN IN BTN -->
+        <a class="header__sign-in-btn" href="">Sign in</a>
+        <!-- ENTER APP BTN -->
+        <a class="header__enter-app-btn btn" href="#"
+          >Enter app<svg
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="header__enter-app-arrow-btn"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"
+            />
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <!-- MOBILE NAV SECTION----------------- -->
+    <div class="mobile-nav" id="mobile-nav">
+      <button class="mobile__nav-close-btn" id="close-btn">close</button>
+      <img
+        class="mobile-nav__logo"
+        src="public/logo.png"
+        alt="Girl holding a cup of coffee"
+        loading="lazy"
+        width="720"
+        height="972"
+      />
+
+      <!-- MOBILE NAV SOCIALS SECTION-------- -->
+      <div class="mobile-nav__social-wrapper">
+        <a
+          rel="noreferrer noopener"
+          aria-label="Github"
+          class="mobile-nav__social"
+          href="http://github.com"
+          target="_blank"
+          ><i class="lni lni-github" aria-hidden="true" title="Github"></i
+        ></a>
+        <a
+          rel="noreferrer noopener"
+          aria-label="youtube"
+          class="mobile-nav__social"
+          href="http://youtube.com"
+          target="_blank"
+          ><i class="lni lni-youtube" aria-hidden="true" title="youtube"></i
+        ></a>
+        <a
+          rel="noreferrer noopener"
+          aria-label="discord link"
+          class="mobile-nav__social"
+          href="http://discord.com"
+          target="_blank"
+          ><i class="lni lni-discord" aria-hidden="true" title="discord"></i
+        ></a>
+      </div>
+      <!-- MOBILE NAV SEPARATOR -->
+      <div class="mobile-nav__separator"></div>
+      <!-- MOBILE NAV SIGN -IN BUTTON -->
+      <a class="mobile-nav__sign-in-btn" href="">Sign in</a>
+      <!-- MOBILE NAV ENTER APP BTN -->
+      <a class="mobile-nav__enter-app-btn btn" href="#"
+        >Enter app<svg
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="mobile-nav__enter-app-arrow-btn"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"
+          />
+        </svg>
+      </a>
+    </div>
+    <main>
+      <!-- HERO SECTION-------- -->
+      <section class="hero container section">
+        <img
+          class="hero__logo"
+          src="public/hero.png"
+          alt="Guy sitting in a wheel chair"
+          width="1386"
+          height="1809"
+          loading="lazy"
+        />
+        <h1 class="hero__title">
+          Become the web developer <br class="hero__br" />you were always
+          destined to be.
+        </h1>
+        <p class="hero__description1">
+          Slaying the dragon is about facing your fears, pursuing meaning and
+          transforming into the web developer you were always destined to be.
+        </p>
+        <p class="hero__description2">
+          Here you will start your journey, it will not be easy - you will
+          suffer - but you will go all the way. Slaying The Dragon is a learning
+          platform for the bravest adventurer aspiring to defeat the biggest
+          dragon of all - web development.
+          <strong>I currently offer a CSS course </strong> and
+          <strong>a JS course </strong>, with plans to release more courses
+          soon, including <strong>DSA </strong>- <strong>ReactJS</strong> -
+          <strong>NextJS</strong> and more. You have decided upon your purpose -
+          <strong>you will slay the dragon.</strong>
+        </p>
+        <button class="hero__btn btn" aria-label="Preview button">
+          Preview CSS course
+        </button>
+      </section>
+
+      <!-- PRICING SECTION----------------------- -->
+      <section class="pricing container section">
+        <h2 class="title">courses</h2>
+        <!-- PRICING BOXES -->
+        <div class="pricing__box-wrapper">
+          <div class="pricing__box pricing__box-0margin pricing__box--js">
+            <div>
+              <h3 class="pricing__box-title">JavaScript</h3>
+              <p class="pricing__box-description1">
+                The Complete JavaScript course
+              </p>
+            </div>
+            <div>
+              <p class="pricing__box-description2">
+                JS (JavaScript) is one of the most widely used programming
+                languages in the world. It allows us to add interactivity to our
+                web pages but can also be used to build web, mobile and desktop
+                apps, real-time networking apps, command-line tools, games and
+                more.
+              </p>
+              <button class="pricing__btn btn">Buy now 50$</button>
+            </div>
+          </div>
+          <div class="pricing__box pricing__box--css">
+            <div>
+              <h3 class="pricing__box-title">CSS</h3>
+              <p class="pricing__box-description1">
+                The Complete Cascading Stylesheet course
+              </p>
+            </div>
+            <div>
+              <p class="pricing__box-description2">
+                CSS (Cascading Style Sheets) is a stylesheet language
+                responsible for the styling of your web page. It is used to
+                express how HTML elements are styled.
+              </p>
+              <button class="pricing__btn btn">Buy now 50$</button>
+            </div>
+          </div>
+          <div class="pricing__box pricing__box--react">
+            <div>
+              <h3 class="pricing__box-title">ReactJS</h3>
+              <p class="pricing__box-description1">
+                The Complete ReactJS course
+              </p>
+            </div>
+            <div>
+              <p class="pricing__box-description2">
+                ReactJS (A JavaScript library for building user interfaces) is
+                an open-source, declarative and component-based javascript
+                library. It is the most popular Javascript front-end
+                library/framework and is widely used to build single page
+                application and user interfaces.
+              </p>
+              <button class="pricing__btn btn">Buy now 50$</button>
+            </div>
+          </div>
+          <div class="pricing__box pricing__box--next">
+               <div>
+              <h3 class="pricing__box-title">NextJS</h3>
+              <p class="pricing__box-description1">
+                The Complete NextJS course
+              </p>
+                  </div>
+             <div>
+            <p class="pricing__box-description2">
+              NextJS (The React framework for production) is a React framework
+              with all the features you need for production - hybrid, static &
+              server rendering, TypeScript support, smart bundling, route
+              pre-fetching, and more. No config needed and great developer
+              experience.
+            </p>
+            <button class="pricing__btn btn">Buy now 50$</button>
+              </div>
+        </div>
+      </section>
+      <!-- ABOUT SECTION---------------------------------- -->
+      <section class="about container section" >
+        <h3 class="title">about</h3>
+        <div class="about__box-container">
+            <!-- ABOUT BOX 1--------- -->
+        <div class="about__box1">
+            <h2 class="about__box1-title">Slaying The Dragon</h2>
+            <p class="about__box1-description1">Lorem, ipsum dolor. <a href="">YouTube channel</a> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima corporis dolor adipisci delectus nemo? Quis illo, laudantium ducimus vero repudiandae velit! Iusto, quo! Nemo similique ipsum aspernatur minus quam necessitatibus!</p>
+            <p class="about__box1-description2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur dolorem dolore earum doloremque eos ipsa. Nisi omnis ipsam cumque laboriosam necessitatibus. Ducimus, iure? Doloremque, ipsa quam tempora incidunt porro nobis.!</p>
+            <a class="about__btn btn" href="#" target="_blank" rel="noopener noreferrer">Join the discord <i class="lni lni-discord about__icon" aria-hidden="true" title="discord"></i
+          ></a>
+        </div>
+        <!-- box 2 ---------------------- -->
+        <div class="about__box2">
+            <div>
+            <h3 class="about__label">Channel Total Subscribers</h3>
+            <p class="about__stat">141,000 <span class="about__span">+ subs</span></p>
+            </div>
+            <div>
+            <h3 class="about__label">Channel Total Views</h3>
+            <p class="about__stat">16,000,000 <span class="about__span">+ views</span></p>
+            </div>
+            <div>
+            <h3 class="about__label">Channel Total amount Watch Hours</h3>
+            <p class="about__stat">333,000<span class="about__span">+ watch hours</span></p>
+            </div>
+            <div>
+            <h3 class="about__label">Channel Total Video Uploaded</h3>
+            <p class="about__stat">17 <span class="about__span">+ videos uploaded</span></p>
+            </div>
+        </div>
+          </div>
+      </section>
+      <!-- TESTIMONIALS  SECTION---------------------- -->
+      <section class="testimonials section container">
+        <h2 class="title"> Love and support</h2>
+            <h2 class="testimonials__title">Testimonials</h2>
+            <p class="testimonials__description">Lorem ipsum adipisicing elit. Numquam id doloremque fuga labore quis. odit, ut maxime amet nam perspiciatis sed. Aliquam magni at dolores?: <a href="">Wall of Love</a></p>
+            <!-- TESTIMONIALS BOX---------- -->
+             <div class="testimonials__box-container">
+                <div class="testimonials__box testimonials__box--0margin">
+                    <p class="testimonials__comment">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa illum excepturi suscipit. At assumenda iusto inventore dolores pariatur cum incidunt vel, quibusdam eveniet saepe asperiores voluptas natus eius ex nam."</p>
+                    <p class="testimonials__name">@jon Doe</p>
+                </div>
+                <div class="testimonials__box">
+                    <p class="testimonials__comment">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa illum excepturi suscipit. At assumenda iusto inventore dolores pariatur cum incidunt vel, quibusdam eveniet saepe asperiores voluptas natus eius ex nam."</p>
+                    <p class="testimonials__name">@jon Doe</p>
+                </div>
+                <div class="testimonials__box">
+                    <p class="testimonials__comment">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa illum excepturi suscipit. At assumenda iusto inventore dolores pariatur cum incidunt vel, quibusdam eveniet saepe asperiores voluptas natus eius ex nam."</p>
+                    <p class="testimonials__name">@jon Doe</p>
+                </div>
+                <div class="testimonials__box">
+                    <p class="testimonials__comment">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa illum excepturi suscipit. At assumenda iusto inventore dolores pariatur cum incidunt vel, quibusdam eveniet saepe asperiores voluptas natus eius ex nam."</p>
+                    <p class="testimonials__name">@jon Doe</p>
+                </div>
+                <div class="testimonials__box">
+                    <p class="testimonials__comment">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa illum excepturi suscipit. At assumenda iusto inventore dolores pariatur cum incidunt vel, quibusdam eveniet saepe asperiores voluptas natus eius ex nam."</p>
+                    <p class="testimonials__name">@jon Doe</p>
+                </div>
+                <div class="testimonials__box">
+                    <p class="testimonials__comment">"Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa illum excepturi suscipit. At assumenda iusto inventore dolores pariatur cum incidunt vel, quibusdam eveniet saepe asperiores voluptas natus eius ex nam."</p>
+                    <p class="testimonials__name">@jon Doe</p>
+                </div>
+             </div>
+      </section>
+
+      <!-- FEATURES SECTION -->
+
+      <section class="features section container">
+        <h2 class="title">features</h2>
+        <div class="features__flex-container">
+            <!-- features box1----section----------- -->
+            <div class="features__content-box">
+                <h2 class="features__title">A better way to learn</h2>
+                <p class="features__description">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda voluptatibus, libero odit dicta amet autem explicabo illum dolorum. Aut fugiat aliquid odit iusto, ipsum pariatur </p>
+            </div>
+<!-- features box2----section----------- -->
+ <div class="features__grid-box">
+    <div class="features__box features__box--0margin">
+                <div class="feature__box-icon-container">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature__box-icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+</svg>
+
+                </div>
+                <h3 class="features__box-title">Beginner friendly</h3>
+                <p class="features__box-description">Each course assumes 0 knowledge of the language being presented. If you take my CSS course, I assume you know little to nothing about CSS.</p>
+            </div>
+            <div class="features__box ">
+                <div class="feature__box-icon-container">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature__box-icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+</svg>
+
+                </div>
+                <h3 class="features__box-title">Beginner friendly</h3>
+                <p class="features__box-description">Each course assumes 0 knowledge of the language being presented. If you take my CSS course, I assume you know little to nothing about CSS.</p>
+            </div>
+            <div class="features__box ">
+                <div class="feature__box-icon-container">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature__box-icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+</svg>
+
+                </div>
+                <h3 class="features__box-title">Beginner friendly</h3>
+                <p class="features__box-description">Each course assumes 0 knowledge of the language being presented. If you take my CSS course, I assume you know little to nothing about CSS.</p>
+            </div>
+            <div class="features__box ">
+                <div class="feature__box-icon-container">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature__box-icon">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+</svg>
+
+                </div>
+                <h3 class="features__box-title">Beginner friendly</h3>
+                <p class="features__box-description">Each course assumes 0 knowledge of the language being presented. If you take my CSS course, I assume you know little to nothing about CSS.</p>
+            </div>
+ </div>
+
+        </div>
+      </section>
+      <!-- FAQ SECTION ------------------- -->
+      <section class="faq section container">
+        <h2 class="title">faq</h2>
+        <h2 class="faq__title">Frequently asked questions</h2>
+        <p class="faq__description">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias, quia quam culpa quasi hic rerum at libero eius ut omnis cumque totam cupiditate excepturi iste asperiores similique repudiandae repellat earum?</p>
+        <div class="faq__grid-container">
+            <div class="faq__box faq__box--0margin ">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+            <div class="faq__box">
+                <h3 class="faq__box-title">Is there a free demo I can try?</h3>
+                <p class="faq__description-box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, unde officia! Odio maiores excepturi blanditiis modi commodi fugiat corporis, illum ab provident debitis cum. Dolores mollitia architecto obcaecati illo deserunt.</p>
+            </div>
+        </div>
+      </section>
+
+      <!-- CALL TO ACTION SECTION ------- -->
+      <section class="cta section container">
+        <img class="cta__logo" src="public/cta.png" alt="Guy stooping down" width="1020" height="1407" loading="lazy">
+        <h2 class="cta__title">You have decided upon your purpose.</h2>
+        <p class="cta__description">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Mollitia velit error nobis, amet cumque, esse voluptatibus, iusto quia ut eligendi debitis. Dolore impedit odit illo necessitatibus voluptas quas facere laboriosam?</p>
+      <a class="cta__enter-app-btn btn" href="#"
+        >Enter app<svg
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="cta__enter-app-arrow-btn"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"
+          />
+        </svg>
+      </a>
+      </section>
+    </main>
+    <footer class="footer section">
+        <h3 class="footer__title">~ slaying the dragon ~</h3>
+        <P class="footer__description">&copy;Patrick Gayle</P>
+    </footer>
+  </body>
+</html>
